@@ -1,0 +1,20 @@
+# Anki temp files
+*.tmp
+*.sqlite-journal
+collection.media/*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Large media archives (optional, dùng Git LFS thì không cần)
+# assets/raw-media/*.zip
+
+# Local backup
+backups/
