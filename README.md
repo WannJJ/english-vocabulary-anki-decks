@@ -1,6 +1,6 @@
 # 🇬🇧→🇻🇳 English Vocabulary Anki Decks
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 ![Deck Count](https://img.shields.io/badge/Decks-15-blue)
 ![Notes](https://img.shields.io/badge/Notes-15%2C000%2B-orange)
 ![CEFR](https://img.shields.io/badge/CEFR-B1→C2-green)
@@ -10,12 +10,14 @@
 
 ## ✨ Highlights
 
-- **15,000+ curated notes** across vocabulary, phrasal verbs, idioms, and common phrases
+- **12,000+ curated notes** across vocabulary, phrasal verbs, idioms, and common phrases
 - **CEFR-graded progression**: B1 → B2 → C1 → C2, mapped to BNC/COCA word frequency bands
 - **Beautifully designed cards** with custom HTML/CSS/JS templates (multiple layouts to reduce fatigue)
 - **Rich content per card**: Vietnamese translation, IPA pronunciation, example sentences, synonyms, antonyms, word families, usage notes, and illustrations
 - **Pronunciation audio** powered by custom JavaScript TTS integration
 - **Time-tested**: each deck represents 1–2 months of active study with proven retention
+- **Bidirectional learning**: forward (EN→VI) and reverse (VI→EN) cards prevent passive recognition
+- **4 mixed card templates** per deck to reduce fatigue and strengthen memory encoding
 
 ## 📊 Deck Index
 
@@ -34,27 +36,101 @@
 
 ## 🎨 Card Design Showcase
 
+Each deck uses **4 distinct card templates** intentionally mixed together to 
+prevent visual fatigue and strengthen memory through varied presentation formats.
+This section showcases 2 representative templates.
+
+### Understanding Card Directions
+
+Every note generates **two card directions** to prevent passive recognition 
+and build active recall:
+
+| Direction | Front (Question) | Back (Answer) | Learning Goal |
+|-----------|------------------|---------------|---------------|
+| **Forward** (EN→VI) | English word + IPA + audio | Vietnamese meaning + examples + usage notes | Recognition & comprehension |
+| **Reverse** (VI→EN) | Vietnamese meaning + image | English word + IPA + examples | Active production & recall |
+
+This bidirectional approach forces both **receptive** and **productive** 
+vocabulary knowledge — a critical distinction for moving from B2 to C1+ levels.
+
+---
+
+### Template A: Classic Vocabulary Layout
+
 <div align="center">
 
-**Vocabulary Card — Dark Mode**
-<img src="./assets/previews/vocabulary-card-dark.png" alt="Vocabulary card dark mode" width="400"/>
+#### Forward Card (English → Vietnamese)
 
-**Vocabulary Card — Light Mode**
-<img src="./assets/previews/vocabulary-card-light.png" alt="Vocabulary card light mode" width="400"/>
+**Front — What do you see?**
+<img src="./assets/previews/template-A/forward-front.png" alt="Template A forward front" width="380"/>
+<br><em>English word, IPA, click-to-play audio button</em>
 
-**Idiom Card**
-<img src="./assets/previews/idiom-card.png" alt="Idiom card" width="400"/>
+**Back — The answer revealed**
+<img src="./assets/previews/template-A/forward-back.png" alt="Template A forward back" width="380"/>
+<br><em>Vietnamese meaning, 2-3 example sentences, synonyms, antonyms, word family</em>
 
-**Phrasal Verb Card**
-<img src="./assets/previews/phrasal-verb-card.png" alt="Phrasal verb card" width="400"/>
+<br>
+
+#### Reverse Card (Vietnamese → English)
+
+**Front — Vietnamese meaning as the prompt**
+<img src="./assets/previews/template-A/reverse-front.png" alt="Template A reverse front" width="380"/>
+<br><em>Vietnamese translation + illustrative image</em>
+
+**Back — English word revealed**
+<img src="./assets/previews/template-A/reverse-back.png" alt="Template A reverse back" width="380"/>
+<br><em>English word with IPA, audio, example sentences, usage notes</em>
 
 </div>
 
-Each card features:
-- **Front**: English word/phrase with IPA, click-to-play audio
-- **Back**: Vietnamese translation, definitions, 2–3 example sentences, synonyms/antonyms, word family, usage notes, mnemonic images
+---
 
-Templates use vanilla JavaScript for audio playback and responsive CSS for dark/light theme switching.
+### Template B: Context-Rich Layout
+
+*This template emphasizes example sentences and real-world usage, ideal for 
+advanced vocabulary (C1-C2) where context matters more than direct translation.*
+
+<div align="center">
+
+#### Forward Card (English → Vietnamese)
+
+**Front**
+<img src="./assets/previews/template-B/forward-front.png" alt="Template B forward front" width="380"/>
+
+**Back**
+<img src="./assets/previews/template-B/forward-back.png" alt="Template B forward back" width="380"/>
+
+<br>
+
+#### Reverse Card (Vietnamese → English)
+
+**Front**
+<img src="./assets/previews/template-B/reverse-front.png" alt="Template B reverse front" width="380"/>
+
+**Back**
+<img src="./assets/previews/template-B/reverse-back.png" alt="Template B reverse back" width="380"/>
+
+</div>
+
+---
+
+### Why 4 Templates Mixed in Every Deck?
+
+| Template | Strength | Best For |
+|----------|----------|----------|
+| A — Classic | Quick scanning, clean hierarchy | High-frequency vocabulary |
+| B — Context-Rich | Deep processing, nuance capture | Advanced/literary words |
+| C — Minimalist | Fast review sessions | Revision of known words |
+| D — Visual | Strong image association | Concrete nouns, idioms |
+
+By mixing all 4 templates within a single deck, learners encounter the same 
+word through different cognitive frames — significantly improving long-term 
+retention compared to uniform card designs.
+
+> 💡 **Note**: The same underlying note (e.g., `ubiquitous`) can appear in any 
+> of the 4 templates depending on which note type it was assigned. This is 
+> intentional — it trains your brain to access the word from multiple angles.
+
 
 ## 🚀 Getting Started
 
@@ -79,7 +155,7 @@ Templates use vanilla JavaScript for audio playback and responsive CSS for dark/
 │   ├── idioms/               # Idiom collections (3 volumes)
 │   ├── phrasal-verbs/        # Phrasal verb collection
 │   └── quarterly-compilations/ # Quarterly compilations (Releases only)
-├── templates/                # HTML/CSS/JS source for card designs
+├── note-types/               # Raw Anki template code (with {{field}} placeholders)
 ├── metadata/                 # Deck index and field documentation
 ├── assets/                   # Screenshots and preview images
 └── docs/                     # Guides for users and contributors
@@ -93,6 +169,8 @@ Templates use vanilla JavaScript for audio playback and responsive CSS for dark/
 - **Linguists/educators** interested in frequency-graded vocabulary acquisition
 
 > ⚠️ **Note on language**: Cards provide Vietnamese translations and explanations as this collection was built by and for Vietnamese learners. English-only learners may still find the structure, examples, and templates useful.
+
+> ⚠️ **Note on media**: This collection contains third-party images used under fair use for educational purposes. Copyright owners may request removal via the [Disclaimer](./DISCLAIMER.md).
 
 ## 📈 Learning Progression Chart
 
@@ -112,7 +190,8 @@ The decks follow a deliberate 18-month trajectory:
 - **JavaScript**: Lightweight TTS integration using Web Speech API + fallback to bundled audio
 - **Responsive**: Works on Anki Desktop, AnkiMobile, and AnkiDroid
 
-Source templates are in [`templates/`](./templates/) — feel free to fork and adapt.
+Raw template code (with Anki `{{field}}` placeholders) is available in [`note-types/`](./note-types/) for advanced users who want to fork or adapt 
+the card designs. Note that the recommended way to use these templates is to simply import a `.apkg` deck — the templates come embedded and ready to use.
 
 ### Vocabulary Source
 Word frequencies follow the [BNC/COCA corpus](https://www.english-corpora.org/coca/) rankings. Each deck's README notes specify the exact frequency band covered.
@@ -129,7 +208,15 @@ Potential areas:
 
 ## 📄 License
 
-This collection is released under the [MIT License](./LICENSE). Card content derived from public domain sources (Wiktionary, Wikipedia) retains its original licenses.
+**Original content** (deck structure, card templates, curation methodology, 
+Vietnamese translations) is licensed under the 
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+**Third-party content** (images, audio, vocabulary data) is used under fair 
+use for educational purposes. See the full [Disclaimer](./DISCLAIMER.md) for details.
+
+This collection is distributed **for free, non-commercial educational use**. 
+Commercial redistribution, bundling, or resale is prohibited by the CC-BY-NC-SA license.
 
 ## ☕ Support
 
