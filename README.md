@@ -19,6 +19,32 @@
 - **Bidirectional learning**: forward (EN→VI) and reverse (VI→EN) cards prevent passive recognition
 - **4 mixed card templates** per deck to reduce fatigue and strengthen memory encoding
 
+## 🧪 Vocabulary Placement Test
+
+> **Don't know where to start?** Take our interactive placement test to estimate your vocabulary size and CEFR level.
+
+<div align="center">
+
+### [👉 Try the Placement Test](https://WannJJ.github.io/english-vocabulary-anki-decks/tools/placement-test/)
+
+[![Placement Test](./tools/placement-test/assets/screenshot.png)](https://WannJJ.github.io/english-vocabulary-anki-decks/tools/placement-test/)
+
+</div>
+
+### How it helps you
+
+| Your estimated level | Recommended starting deck |
+|---|---|
+| A2 (1k–2k words) | [`01_intermediate_B1_1k-5k`](./decks/vocabulary/01_intermediate_B1_1k-5k/) |
+| B1 (2k–5k words) | [`02_upper-intermediate_B2_5k-8k`](./decks/vocabulary/02_upper-intermediate_B2_5k-8k/) |
+| B2 (5k–8k words) | [`03_advanced_C1_8k-12k`](./decks/vocabulary/03_advanced_C1_8k-12k/) |
+| C1+ (8k+ words) | [`04_proficient_C2_12k-15k`](./decks/vocabulary/04_proficient_C2_12k-15k/) |
+
+The test uses **30 questions** sampled across COCA frequency bands 1k–15k, with a deliberate "I don't know" option to eliminate guessing bias. See [methodology](./tools/placement-test/README.md#-methodology) for details.
+
+Source code: [`tools/placement-test/`](./tools/placement-test/)
+
+
 ## 📊 Deck Index
 
 | Deck | Level | COCA Range | Notes | Period |
